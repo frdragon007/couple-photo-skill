@@ -60,6 +60,10 @@ python3 scripts/build_prompt.py --list-scenes
 
 从 #FollowMeTo 和获奖订婚照里学的：纵深三层（前景手/虚化物、中景人物、背景地点）、引导线与框架、大景留白、景别变化（大景/中景/近景/手部特写）、给动作不给姿势、两到三个接触点、两张脸同一种光质、服装与场景色彩协调、可信的不完美、组图标志性母题。详见 `references/photography-craft.md`。
 
+## 和谐与审美
+
+和谐不是各自完美，而是属于同一张照片、同一个瞬间、同一个现实等级：美颜预算统一、身份锚点不可抹、年龄与生活状态匹配、光色与摄影物理统一、镜头规律（自拍透视/镜像逻辑）、接触要有重量、微表情不对称、同天气同场合、场景有生活痕迹、一张一个主角。交付前用 8 维评分卡逐张打分，身份或接触低于 4 分重做。详见 `references/harmony-aesthetics.md`。
+
 ## 质检标准
 
 - 两张脸在每一张里都不能漂移，必须还是同两个人
@@ -85,6 +89,7 @@ python3 scripts/build_prompt.py --list-scenes
 │   ├── scenes-and-poses.md
 │   ├── photography-craft.md
 │   ├── selfie-poses.md
+│   ├── harmony-aesthetics.md
 │   └── safety-and-consent.md
 ├── templates/
 │   └── delivery-package.md

@@ -93,7 +93,35 @@ See [the selfie pose library](references/selfie-poses.md) for emotion mapping.
 
 See [photography craft notes](references/photography-craft.md) for the full checklist.
 
+## Harmony and aesthetic restraint
+
+Harmony is not both people looking perfect. It is both people belonging to the same photograph, the same moment, and the same level of reality.
+
+- Set a beauty budget before generating. Decide one polish level for the whole frame (everyday phone photo, polished social post, or editorial) and hold both people, the clothes, and the setting to it. The common failure is one person at editorial level, the partner at everyday level, and a showroom-perfect background behind them.
+
+- Protect identity anchors. Name each person's non-negotiable features before generating (face width, eye shape, nose, mouth, hairline, glasses, moles, smile asymmetry) and check them afterward. Beautification that erases anchors trades likeness for generic prettiness and reads as a different, more famous-looking person.
+
+- Match age and life stage presentation. Skin texture, makeup intensity, hairstyle effort, clothing formality, and body language should suggest two people who plausibly share a life. Heavy glam makeup beside a bare everyday face, or a gown beside a hoodie without a story reason, breaks harmony even when each person looks good alone.
+
+- Unify the photographic physics. One light direction, one color temperature, one sharpness and grain level, one depth of field, and consistent catchlights in both eyes of both people. Check that shadows fall the same way, glasses reflect the same environment, and skin highlights share the same source.
+
+- Respect lens behavior. Selfies widen near faces and shrink far ones; keep both faces at similar distance or accept the size difference as real. Mirror frames must obey mirror logic: phone orientation, reversed details, and no impossible reflections. Wide frames should not keep faces studio-sharp while the setting melts.
+
+- Make contact physical. Where bodies touch, show weight and compression: a head resting on a shoulder presses fabric, a squeezed cheek deforms, clasped hands share pressure, hair falls over a shoulder instead of merging into it. Floating contact is a top AI tell.
+
+- Keep micro-expression asymmetry. Real faces are slightly uneven: one eye narrows more, one mouth corner lifts first, heads tilt at different angles. Perfectly mirrored smiles and identical head tilts look generated. Let one person lead the emotion and the other react a beat behind.
+
+- Dress for the same weather and occasion. Coat weight, sleeve length, footwear, and formality must agree with the scene and with each other. One accent color repeated between them is enough; matching outfits plus matching accessories plus matching poses is costume, not couple.
+
+- Keep the setting lived-in. A believable room has one or two imperfect details and ordinary objects; a believable street has uneven light and partial strangers kept out of focus or out of frame. Backgrounds that are cleaner than the people steal reality from the couple.
+
+- One hero element per frame. Choose what the frame is about (the gesture, the place, the light, the laugh) and let everything else support it. When outfit, background, pose, and expression all compete, the frame looks like an advertisement.
+
+See [harmony and aesthetics notes](references/harmony-aesthetics.md) for the scoring rubric.
+
 ## Check and deliver
+
+- Score every frame before delivery on identity, polish parity, age and style parity, light and color unity, contact physics, expression believability, lens logic, and setting believability. Regenerate any frame scoring below 4 of 5 on identity or contact, or below 3 of 5 on any other axis; do not average away a failing axis.
 
 - Check composition as well as anatomy: foreground depth, leading lines, negative space, shot-scale variety across the set, contact points, and whether each frame's emotion matches its scene. Regenerate flat, symmetrical, face-filled frames.
 
