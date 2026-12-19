@@ -22,6 +22,8 @@
 
 - Choose one mood level for the set. Use early dating for distance and eye contact, honeymoon for hand-holding and close selfies, and long-term partners for relaxed home and everyday scenes.
 
+- Match expressions to each other and to the mood. Both people must share the same emotional intensity in every frame: if one is laughing, the other laughs too. Never leave one person with a serious, closed-mouth, ID-photo expression while the partner smiles at the camera, especially when the source portrait was a neutral selfie. Specify relaxed brows, smiling eyes, and a natural open smile for dating and honeymoon moods.
+
 - Match poses to the mood. Do not mix shy distance in one frame with wedding-level intimacy in the next frame of the same set.
 
 - Coordinate outfits by color family and formality. Use echoing colors and fabrics instead of identical costumes.
