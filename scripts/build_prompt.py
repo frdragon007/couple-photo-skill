@@ -90,6 +90,7 @@ def main() -> int:
     parser.add_argument("--scene", choices=sorted(SCENES), default="cafe")
     parser.add_argument("--mood", choices=sorted(MOODS), default="honeymoon")
     parser.add_argument("--camera", choices=sorted(CAMERAS), default="selfie")
+    parser.add_argument("--mode", choices=["precision","vitality","faceless","carousel","daily","detail"], default="precision")
     parser.add_argument("--pose", choices=sorted(SELFIE_POSES), default=None)
     parser.add_argument("--list-scenes", action="store_true")
     args = parser.parse_args()
