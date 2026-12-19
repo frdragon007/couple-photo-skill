@@ -155,6 +155,19 @@ Harmony is not both people looking perfect. It is both people belonging to the s
 
 See [harmony and aesthetics notes](references/harmony-aesthetics.md) for the scoring rubric.
 
+## Input quality gate
+
+Reference selection is the largest single determinant of identity accuracy. Before generating, grade each input and say plainly what it can and cannot support:
+
+- Works: soft diffuse daylight or window light, eye-level front or slight three-quarter angle, relaxed neutral or gentle smile, head and shoulders filling at least 40 percent of frame, one subject, clean background, sharp, recent appearance.
+- Drifts: harsh overhead or neon light, backlit silhouette, extreme high-angle or wide-angle close selfie, wide laughing mouth (locks every scene into that expression), distant full-body shot where the face is tiny, group photos, heavy filters, sunglasses, outdated hairstyle or beard state.
+
+When an input is weak, ask for a better one with the specific reason, or proceed with the matching method (face crop, two-step identity, original-photo edit) and state the expected ceiling. Multiple references help only when they show the same person under consistent conditions from different angles; conflicting references blend into nobody. Keep each person's reference set identical across the whole set.
+
+## Seasonal and milestone scenes
+
+Extend the scene library by calendar and life event, keeping the same identity, outfit-harmony, and emotion rules: spring blossom walk, summer fair at dusk, autumn leaves, winter snowfall, New Year fireworks, anniversary dinner, engagement moment, wedding first dance, moving into a new home, first trip together. Seasonal clothing weight must match the scene; a summer dress in snow breaks believability faster than any face drift.
+
 ## Set formats beyond nine singles
 
 - Photo-booth grid: one 3x3 master image, same subjects, room, wardrobe, framing, and lighting in all nine panels; only expressions, small head movements, and synchronized micro-poses change. Both perform the same or mirrored gesture per panel. List the nine panel poses in order so the user can request targeted regeneration of one panel. Square overall output, no text.
