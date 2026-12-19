@@ -168,6 +168,18 @@ When an input is weak, ask for a better one with the specific reason, or proceed
 
 Extend the scene library by calendar and life event, keeping the same identity, outfit-harmony, and emotion rules: spring blossom walk, summer fair at dusk, autumn leaves, winter snowfall, New Year fireworks, anniversary dinner, engagement moment, wedding first dance, moving into a new home, first trip together. Seasonal clothing weight must match the scene; a summer dress in snow breaks believability faster than any face drift.
 
+## Chinese wedding styles
+
+When the set is a wedding set, offer the three Chinese bridal families correctly instead of one generic red dress: longfeng gua (Cantonese, short top and straight skirt, dense gold and silver dragon-phoenix embroidery), xiuhe fu (looser cut, wide sleeves, mamian or pleated skirt, floral embroidery, forgiving silhouette), and modern qipao (fitted, traditional-meets-modern). Pair with gold hair ornaments, step-shake tassels, embroidered round fan, red lantern, or oil-paper umbrella; the man wears red or black-red Chinese formal wear or a modern Chinese-style suit with restrained traditional detail. Compose symmetrically with layered depth, restrained elegant posture (side stance, lowered gaze, gentle smile), courtyard or lattice-window light, and one close detail frame of embroidery, frog buttons, or tassels. Jewelry and embroidery deform easily: keep ornaments large and simple, check them in quality control, and regenerate frames with melted ornaments rather than delivering them.
+
+## Disclosure and provenance on delivery
+
+Realistic AI couple photos carry disclosure duties that differ by layer, and the delivery package must cover all of them: a visible AI-generated label in the caption or on the image, the platform AI toggle when publishing, and preservation of any embedded provenance metadata (C2PA content credentials or invisible watermark) the generator provides. Never strip metadata, crop out labels, or advise publishing realistic frames unlabeled; undisclosed realistic AI loses recommendation eligibility on major platforms and can violate labeling law. State in the delivery package which label text to use and remind the user that screenshots and re-uploads strip metadata, so the visible label is the one that survives.
+
+## Export for print and frames
+
+When frames will be printed or framed, generate or upscale to the print size before delivery (at least 3000 pixels on the long edge for a 10-inch print), keep faces away from crop edges with safe margins, check skin texture at 100 percent zoom because print exposes plastic skin that screens forgive, and deliver both a print file and a screen file. Color that looks warm on a phone often prints dark; lift shadows slightly for the print version.
+
 ## Set formats beyond nine singles
 
 - Photo-booth grid: one 3x3 master image, same subjects, room, wardrobe, framing, and lighting in all nine panels; only expressions, small head movements, and synchronized micro-poses change. Both perform the same or mirrored gesture per panel. List the nine panel poses in order so the user can request targeted regeneration of one panel. Square overall output, no text.
