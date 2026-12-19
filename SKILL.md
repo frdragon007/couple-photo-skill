@@ -99,7 +99,9 @@ Harmony is not both people looking perfect. It is both people belonging to the s
 
 - Set a beauty budget before generating. Decide one polish level for the whole frame (everyday phone photo, polished social post, or editorial) and hold both people, the clothes, and the setting to it. The common failure is one person at editorial level, the partner at everyday level, and a showroom-perfect background behind them.
 
-- Protect identity anchors. Name each person's non-negotiable features before generating (face width, eye shape, nose, mouth, hairline, glasses, moles, smile asymmetry) and check them afterward. Beautification that erases anchors trades likeness for generic prettiness and reads as a different, more famous-looking person.
+- Protect identity anchors. When a source photo is full-body or the face is small in frame, crop and enlarge the face first and pass that face crop as an additional identity reference; small faces drift into generic influencer faces. Name the face shape explicitly (round vs pointed chin, eye size and shape, brow, lip fullness) and forbid slimming it into a different face type.
+
+- Protect identity anchors, continued. Name each person's non-negotiable features before generating (face width, eye shape, nose, mouth, hairline, glasses, moles, smile asymmetry) and check them afterward. Beautification that erases anchors trades likeness for generic prettiness and reads as a different, more famous-looking person.
 
 - Match age and life stage presentation. Skin texture, makeup intensity, hairstyle effort, clothing formality, and body language should suggest two people who plausibly share a life. Heavy glam makeup beside a bare everyday face, or a gown beside a hoodie without a story reason, breaks harmony even when each person looks good alone.
 
