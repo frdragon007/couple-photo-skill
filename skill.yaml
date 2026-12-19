@@ -1,0 +1,5 @@
+name: "couple_photo"
+title: "Couple Photo"
+description: "Create a coherent AI couple photo set from two consented adult portraits, with relationship mood levels, scene and pose libraries, camera language, outfit coordination, and quality checks."
+category: "Work and knowledge"
+include_in_prompt: true

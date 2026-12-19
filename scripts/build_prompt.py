@@ -1,0 +1,66 @@
+#!/usr/bin/env python3
+"""Build a copy-paste prompt for one frame of an AI couple photo set."""
+
+import argparse
+
+SCENES = {
+    "cafe": ("咖啡店约会", "窗边座位旁，桌上有两杯咖啡", "窗边自然光"),
+    "seaside": ("海边旅行", "海滩和落日背景", "黄金时刻逆光"),
+    "home": ("居家沙发", "沙发和暖色台灯旁", "暖色室内光"),
+    "night-market": ("夜市小吃", "小吃摊和灯串虚化背景", "暖色夜景光"),
+    "snow": ("雪天街头", "雪地和街道灯光背景", "冷色天光加暖路灯"),
+    "amusement": ("游乐园", "摩天轮和彩灯背景", "傍晚柔光"),
+    "car": ("车内自拍", "车内座椅上，车窗透光", "车窗自然光"),
+    "supermarket": ("超市采购", "货架虚化背景，推着购物车", "明亮顶光"),
+    "camping": ("露营", "帐篷和篝火旁，星空背景", "篝火暖光"),
+    "birthday": ("生日派对", "蛋糕和气球旁", "暖色室内光"),
+    "fireworks": ("跨年烟花", "江边夜空烟花背景", "夜景加烟花光"),
+    "old-street": ("老街散步", "老建筑和石板路背景", "午后阳光"),
+}
+
+MOODS = {
+    "early": "暧昧期氛围：保持半步距离，眼神交流多，动作克制",
+    "honeymoon": "热恋期氛围：牵手、靠肩、笑容自然，亲密但日常",
+    "longterm": "老夫老妻氛围：松弛默契，日常动作，不刻意摆拍",
+}
+
+CAMERAS = {
+    "selfie": "手机前置自拍视角，一人手臂入镜，轻微广角感",
+    "candid": "朋友他拍视角，自然抓拍，人物可以不看镜头",
+    "film": "胶片机记录感，轻微颗粒和暖色调",
+}
+
+
+def build(scene: str, mood: str, camera: str) -> str:
+    name, background, light = SCENES[scene]
+    return (
+        f"把图一和图二的两个人合成一张情侣日常照，场景是{name}，{background}。"
+        f"{MOODS[mood]}。{CAMERAS[camera]}。"
+        "严格保留两个人的脸型、五官、发型和个人特征，必须一眼认出是同两个人。"
+        "身高差、头身比例、眼线和透视一致，站在同一地面，接触阴影自然。"
+        f"统一光线：{light}，两人光源方向、色温、清晰度和噪点一致。"
+        "服装同色系呼应，不做夸张同款。牵手和遮挡关系正确，手部手指完整自然。"
+        "不多出其他人，背景不出现可读文字和假 Logo。竖版构图，高清，真实生活照片质感。"
+        "这是 AI 生成的情侣写真，人物为有同意的成年人或虚构伴侣。"
+    )
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--scene", choices=sorted(SCENES), default="cafe")
+    parser.add_argument("--mood", choices=sorted(MOODS), default="honeymoon")
+    parser.add_argument("--camera", choices=sorted(CAMERAS), default="selfie")
+    parser.add_argument("--list-scenes", action="store_true")
+    args = parser.parse_args()
+
+    if args.list_scenes:
+        for key, (name, *_rest) in SCENES.items():
+            print(f"{key}: {name}")
+        return 0
+
+    print(build(args.scene, args.mood, args.camera))
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
