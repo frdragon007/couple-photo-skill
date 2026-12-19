@@ -39,6 +39,20 @@ MOODS = {
     "longterm": "老夫老妻氛围：松弛默契，日常动作，不刻意摆拍",
 }
 
+SELFIE_POSES = {
+    "cheek-kiss": "亲脸颊姿势：一人亲对方脸颊，被亲的人对镜头做俏皮反应",
+    "forehead-kiss": "亲额头姿势：一人亲对方额头，被亲的人闭眼轻笑",
+    "foreheads-together": "额头相抵姿势：两人额头贴额头，闭眼安静微笑",
+    "nose-to-nose": "鼻尖相碰姿势：脸贴近鼻尖轻触，忍笑的暧昧感",
+    "cheek-squish": "捏脸姿势：两人同时捏对方脸颊，搞怪欢喜冤家感",
+    "half-hearts": "半心拼图姿势：两人各比半颗心，手在画面中间拼合",
+    "mirror": "镜子自拍：手机入镜，后抱或亲额头，同款穿搭",
+    "phone-cover": "手机挡脸姿势：一人用手机挡脸，另一人宠溺地看她",
+    "piggyback": "背后趴肩姿势：一人趴在对方背上，手臂环着脖子",
+    "whisper": "耳语反应姿势：一人耳语，另一人对镜头惊讶或大笑",
+    "toast": "举杯对镜头姿势：饮料举向镜头形成前景纵深",
+}
+
 CAMERAS = {
     "selfie": "手机前置自拍视角，一人手臂入镜，轻微广角感",
     "candid": "朋友他拍视角，自然抓拍，人物可以不看镜头",
@@ -46,11 +60,12 @@ CAMERAS = {
 }
 
 
-def build(scene: str, mood: str, camera: str) -> str:
+def build(scene: str, mood: str, camera: str, pose: str | None = None) -> str:
     name, background, light = SCENES[scene]
+    pose_text = f"自拍姿势：{SELFIE_POSES[pose]}。手机略高于眼睛微微下倾，举手机的手臂入镜形成前景，两张脸离镜头距离接近。" if pose else ""
     return (
         f"把图一和图二的两个人合成一张情侣日常照，场景是{name}，{background}。"
-        f"{MOODS[mood]}。{CAMERAS[camera]}。本张情感：{EMOTIONS[scene]}，眼神、嘴角、眉毛和头部倾斜都为这个情感服务。"
+        f"{MOODS[mood]}。{CAMERAS[camera]}。{pose_text}"本张情感：{EMOTIONS[scene]}，眼神、嘴角、眉毛和头部倾斜都为这个情感服务。"
         "严格保留两个人的脸型、五官、发型和个人特征，必须一眼认出是同两个人。"
         "身高差、头身比例、眼线和透视一致，站在同一地面，接触阴影自然。"
         "生成前先比较两张源照片的精致程度，对光线、皮肤状态、清晰度和造型相对不精致的一方做自然级美颜精修：重塑光线和眼神光，去油光瑕疵但保留毛孔纹理，校正肤色，整理发丝和眼镜反光；不换脸、不改骨相，保留个人特征，使两人精致程度一致。"
@@ -68,6 +83,7 @@ def main() -> int:
     parser.add_argument("--scene", choices=sorted(SCENES), default="cafe")
     parser.add_argument("--mood", choices=sorted(MOODS), default="honeymoon")
     parser.add_argument("--camera", choices=sorted(CAMERAS), default="selfie")
+    parser.add_argument("--pose", choices=sorted(SELFIE_POSES), default=None)
     parser.add_argument("--list-scenes", action="store_true")
     args = parser.parse_args()
 
@@ -76,7 +92,7 @@ def main() -> int:
             print(f"{key}: {name}")
         return 0
 
-    print(build(args.scene, args.mood, args.camera))
+    print(build(args.scene, args.mood, args.camera, args.pose))
     return 0
 
 

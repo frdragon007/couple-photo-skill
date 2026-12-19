@@ -52,6 +52,10 @@ python3 scripts/build_prompt.py --scene seaside --mood early --camera candid
 python3 scripts/build_prompt.py --list-scenes
 ```
 
+## 网红自拍姿势
+
+自拍模式内置 12 个网红姿势：亲脸颊、亲额头、额头相抵、鼻尖相碰、捏脸、半心拼图、手指比心、镜子自拍、手机挡脸、背后趴肩、耳语反应、举杯对镜头。每个姿势标注情感和适合场景，详见 `references/selfie-poses.md`。
+
 ## 摄影构图
 
 从 #FollowMeTo 和获奖订婚照里学的：纵深三层（前景手/虚化物、中景人物、背景地点）、引导线与框架、大景留白、景别变化（大景/中景/近景/手部特写）、给动作不给姿势、两到三个接触点、两张脸同一种光质、服装与场景色彩协调、可信的不完美、组图标志性母题。详见 `references/photography-craft.md`。
@@ -80,6 +84,7 @@ python3 scripts/build_prompt.py --list-scenes
 ├── references/
 │   ├── scenes-and-poses.md
 │   ├── photography-craft.md
+│   ├── selfie-poses.md
 │   └── safety-and-consent.md
 ├── templates/
 │   └── delivery-package.md

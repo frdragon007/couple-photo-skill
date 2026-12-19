@@ -50,6 +50,27 @@
 
 - Preserve both identities. Keep face shape, eyes, nose, mouth, hairstyle, glasses, and distinctive features recognizable in every frame.
 
+## Selfie mode: influencer poses
+
+When the camera language is selfie, draw from the influencer pose library instead of generic smiling at the lens. Pick poses whose emotion matches the scene, and vary them across the set:
+
+- Cheek kiss: one kisses the other's cheek, the receiver reacts to the camera. Playful sweetness.
+- Forehead kiss: one kisses the forehead, receiver closes eyes softly. Tenderness, protection.
+- Foreheads together, eyes closed: quiet intimacy, the calm frame of a set.
+- Nose to nose: faces close, almost laughing. Tension and play.
+- Cheek squish: both squeeze each other's cheeks. Silly, bickering-couple energy.
+- Half hearts: each makes half a heart, hands meet in the middle. Cute, social-media native.
+- Finger heart / year gesture: small hand gestures near the face for festival and New Year frames.
+- Mirror selfie: phone visible in the mirror, back hug, forehead kiss, or matching outfits; the phone in frame is part of the aesthetic.
+- Phone-cover face: one hides behind the phone or a prop, the other looks at them. Shy, faceless-friendly.
+- Piggyback selfie: one leans on the other's back, arms around the neck. Youthful energy.
+- Whisper and react: one whispers, the other shows a surprised or laughing reaction to the camera.
+- Toast to the camera: drinks raised toward the lens, foreground depth from the cups.
+
+Selfie technique: phone slightly above eye level and tilted down, chins slightly forward, the holding arm visible as a foreground leading line, faces at similar distance from the lens so neither head balloons, and at most one person performing for the camera while the other reacts to them. A four-frame selfie sequence (smile, cheek kiss, foreheads together, laugh) makes a strong mini-set.
+
+See [the selfie pose library](references/selfie-poses.md) for emotion mapping.
+
 ## Compose like a photographer
 
 - Build depth in every frame: a foreground element (a hand reaching toward the lens, blurred flowers, a doorway edge, falling snow), the couple in the middle ground, and a legible background that says where they are. Flat two-people-against-a-wall framing is the main amateur tell.
