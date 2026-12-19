@@ -22,7 +22,19 @@
 
 - Choose one mood level for the set. Use early dating for distance and eye contact, honeymoon for hand-holding and close selfies, and long-term partners for relaxed home and everyday scenes.
 
-- Match expressions to each other and to the mood. Both people must share the same emotional intensity in every frame: if one is laughing, the other laughs too. Never leave one person with a serious, closed-mouth, ID-photo expression while the partner smiles at the camera, especially when the source portrait was a neutral selfie. Keep expression intensity moderate and candid, like a real phone photo: a gentle smile with naturally raised mouth corners, teeth barely showing or not at all, eyes open naturally. Avoid both extremes: no serious closed-mouth ID-photo face, and no exaggerated wide grin, full-teeth laugh, or eyes squeezed shut, which reads as fake.
+- Decide each frame's expression from four inputs together, never from a fixed smile template: the scene, the relationship mood, the pose and camera language, and the emotion that frame should carry in the set's story. State the intended emotion before generating, then direct gaze, mouth, brows, and head tilt to serve it.
+
+- Use this mapping as the default, then adjust for the specific frame:
+  - Quiet or tender scenes (snow, fireworks, seaside sunset, home sofa): soft gaze, gentle closed-mouth or barely-open smile, heads leaning in, looking at each other or into the distance more than at the camera. Emotion: tenderness, calm, belonging.
+  - Playful scenes (amusement park, night market, supermarket, camping): livelier eyes, a real mid-laugh caught mid-moment, looking at each other or reacting to the activity, not both grinning at the lens. Emotion: joy, teasing, shared fun. Keep it candid, not a posed full-teeth grin.
+  - Early-dating mood: restrained smiles, brief eye contact then glancing away, slight shyness, more distance. Emotion: anticipation, nervous sweetness.
+  - Honeymoon mood: warmer, closer, frequent eye contact and touch, relaxed open smiles. Emotion: infatuation, ease together.
+  - Long-term mood: understated, comfortable, half-smiles while doing everyday things, little need to perform for the camera. Emotion: familiarity, quiet companionship.
+  - Selfie camera language: both aware of the lens, expressions directed at the camera. Friend-taken candid: expressions directed at each other or the activity, camera awareness low. Film camera: quieter, more nostalgic expressions.
+
+- Within one frame the two expressions must belong to the same moment: shared emotional intensity, gaze logic that makes sense (both at the camera, or one looking at the other who reacts), and no one left with a serious closed-mouth ID-photo face while the partner performs for the lens. Across a set, vary the emotion by frame so the nine frames do not repeat one expression.
+
+- Keep intensity candid and moderate like a real phone photo. Avoid both extremes: serious ID-photo stiffness, and exaggerated wide grins, full-teeth laughs, or eyes squeezed shut, which read as fake. A playful frame may laugh more, a tender frame less; the scene decides.
 
 - Match poses to the mood. Do not mix shy distance in one frame with wedding-level intimacy in the next frame of the same set.
 
