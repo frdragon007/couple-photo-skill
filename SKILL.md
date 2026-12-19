@@ -18,6 +18,18 @@
 
 - Use the retouched portrait as the identity reference for every frame in the set. Check in quality control that the retouch stayed consistent and did not drift across frames.
 
+## Choose the identity method first
+
+Decide before generating how precise likeness must be, and pick the method accordingly. This choice outranks scene variety.
+
+- Original-photo edit is the most accurate likeness method (verified in testing): edit the partner's original photo and add the other person beside them, keeping their face, hair, outfit, and background unchanged. Regeneration always drifts toward a generic face. Use it when likeness precision matters most; accept that the scene stays the original one.
+- Two-step identity for regenerated scenes: first generate a solo frontal portrait from the face crop and source, verify it matches, then use that verified portrait as the identity reference for couple frames. Describe facial features precisely in words too (face shape, forehead, brow, eye shape, nose, lip fullness) and name what it must not become.
+- Direct regeneration only when a new scene is required and some drift is acceptable. Say so to the user before generating, not after delivery.
+
+Identity outranks candid: big laughs, profile views, and heads thrown back destroy likeness. Cap expression intensity at a gentle smile and keep faces frontal or three-quarter to camera when identity matters; candid feeling comes from hands, posture, and shared focus, not extreme facial movement. Check both faces against references before delivery and regenerate drifted frames even if the mood is good.
+
+Equal eye level, no looming: avoid one standing over the other seated looking down while she looks up; it creates a height and power gap, tucked chin, dangling arm, and forced smile. Prefer both standing, both seated side by side, or walking together, faces near the same height. Give them a shared action mid-moment (walking and talking, looking at a phone together, clinking cups) instead of a posed gaze; candid action fixes stiff posture and fake expression at once, within the expression cap above.
+
 ## Set the relationship mood
 
 - Choose one mood level for the set. Use early dating for distance and eye contact, honeymoon for hand-holding and close selfies, and long-term partners for relaxed home and everyday scenes.
@@ -101,7 +113,7 @@ Harmony is not both people looking perfect. It is both people belonging to the s
 
 - Protect identity anchors. When a source photo is full-body or the face is small in frame, crop and enlarge the face first and pass that face crop as an additional identity reference; small faces drift into generic influencer faces. Name the face shape explicitly (round vs pointed chin, eye size and shape, brow, lip fullness) and forbid slimming it into a different face type.
 
-- Protect identity anchors, continued. Name each person's non-negotiable features before generating (face width, eye shape, nose, mouth, hairline, glasses, moles, smile asymmetry) and check them afterward. Beautification that erases anchors trades likeness for generic prettiness and reads as a different, more famous-looking person.
+- Name each person's non-negotiable features before generating (face width, eye shape, nose, mouth, hairline, glasses, moles, smile asymmetry) and check them afterward. Beautification that erases anchors trades likeness for generic prettiness and reads as a different, more famous-looking person.
 
 - Match age and life stage presentation. Skin texture, makeup intensity, hairstyle effort, clothing formality, and body language should suggest two people who plausibly share a life. Heavy glam makeup beside a bare everyday face, or a gown beside a hoodie without a story reason, breaks harmony even when each person looks good alone.
 
@@ -138,6 +150,10 @@ See [harmony and aesthetics notes](references/harmony-aesthetics.md) for the sco
 - Check height difference, head size, eye lines, perspective, hand and finger anatomy, arm occlusion, and contact shadows in every frame.
 
 - Regenerate frames with face drift, fused hands, extra people, readable fake text, or mismatched light. Do not deliver a set where one frame looks like a different couple.
+
+- Check set consistency across frames: same two faces, same hairstyles, same outfit logic, same polish level. One drifted frame makes the whole set look like different couples; regenerate it or drop it, never deliver it hoping nobody notices.
+
+- Failure recovery: if a frame drifts twice, change method instead of re-rolling the same prompt: switch to original-photo edit, reduce expression intensity, move faces frontal, or enlarge the face crop. Tell the user which tradeoff was made (scene freedom versus likeness).
 
 - Deliver the images with the prompt for each frame, the mood and scene list, and one caption. Label published images as AI generated and never claim the day really happened.
 
