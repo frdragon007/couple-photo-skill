@@ -50,7 +50,31 @@
 
 - Preserve both identities. Keep face shape, eyes, nose, mouth, hairstyle, glasses, and distinctive features recognizable in every frame.
 
+## Compose like a photographer
+
+- Build depth in every frame: a foreground element (a hand reaching toward the lens, blurred flowers, a doorway edge, falling snow), the couple in the middle ground, and a legible background that says where they are. Flat two-people-against-a-wall framing is the main amateur tell.
+
+- Use leading lines and framing: streets, shorelines, railings, arches, and window frames should point at the couple. Leave intentional negative space in wide frames so the setting carries part of the story; do not fill every frame with faces.
+
+- Vary shot scale across the set: wide frames for place, medium frames for body language, close frames for faces, and at least one detail frame (clasped hands, a hand in a pocket, foreheads touching). A set of nine identical medium selfies is a failed set.
+
+- Give every pose an action, not a position: walking and bumping shoulders, whispering, spinning and pulling in, feeding, fixing a scarf, leading by the hand and glancing back. Capture the moment just after the action, when the reaction is real, rather than the held pose.
+
+- Anchor contact: aim for two or three believable contact points (clasped hands, a head on a shoulder, a hand on a waist or jaw). Angle bodies toward each other instead of squaring both to the lens, and give every hand a job.
+
+- Direct light, do not just accept it: both faces in the same quality of light, key light from one side for modeling, rim light on hair in backlight, and golden-hour or window light for tender frames. One face in sun and one in shade is a defect.
+
+- Coordinate color with the scene: outfits echo or deliberately contrast the setting (a red top against snow, cream linen against a sunset sea), with one accent color repeated between the two people.
+
+- Keep believable imperfection: wind in hair, slight motion in a walking frame, natural skin texture, a candid crop. Over-polished, symmetrical, studio-clean frames read as AI even when faces are right.
+
+- Give the set one recurring signature motif, such as the clasped hand seen from the leader's point of view, repeated in two or three frames so the set has an identity.
+
+See [photography craft notes](references/photography-craft.md) for the full checklist.
+
 ## Check and deliver
+
+- Check composition as well as anatomy: foreground depth, leading lines, negative space, shot-scale variety across the set, contact points, and whether each frame's emotion matches its scene. Regenerate flat, symmetrical, face-filled frames.
 
 - Check height difference, head size, eye lines, perspective, hand and finger anatomy, arm occlusion, and contact shadows in every frame.
 

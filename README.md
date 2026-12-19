@@ -52,6 +52,10 @@ python3 scripts/build_prompt.py --scene seaside --mood early --camera candid
 python3 scripts/build_prompt.py --list-scenes
 ```
 
+## 摄影构图
+
+从 #FollowMeTo 和获奖订婚照里学的：纵深三层（前景手/虚化物、中景人物、背景地点）、引导线与框架、大景留白、景别变化（大景/中景/近景/手部特写）、给动作不给姿势、两到三个接触点、两张脸同一种光质、服装与场景色彩协调、可信的不完美、组图标志性母题。详见 `references/photography-craft.md`。
+
 ## 质检标准
 
 - 两张脸在每一张里都不能漂移，必须还是同两个人
@@ -75,6 +79,7 @@ python3 scripts/build_prompt.py --list-scenes
 ├── skill.yaml
 ├── references/
 │   ├── scenes-and-poses.md
+│   ├── photography-craft.md
 │   └── safety-and-consent.md
 ├── templates/
 │   └── delivery-package.md
