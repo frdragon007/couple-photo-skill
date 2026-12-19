@@ -155,6 +155,25 @@ Harmony is not both people looking perfect. It is both people belonging to the s
 
 See [harmony and aesthetics notes](references/harmony-aesthetics.md) for the scoring rubric.
 
+## Camera brief and format lock
+
+Replace vague quality words with concrete photographic decisions in every prompt: focal length (35mm street and lifestyle, 50mm natural perspective, 85mm portrait compression; never wide-angle close-ups, they distort noses and widen faces), aperture and depth of field, camera distance and height, one motivated key light with direction and quality, and one capture look (phone photo, 35mm film, editorial). Lock the aspect ratio before generating (3:4 portrait default, 9:16 vertical, 1:1 square) and verify the output ratio; ratio drift is a defect, not a variation.
+
+Lock absence too: name what must not appear (no extra people, no readable text or logos, no second phone, no beauty-filter smoothing). Any detail left unspecified is a detail the model randomizes, so pin the variables that matter: positions, hand ownership, outfit colors, prop count.
+
+## Diagnose failures, one change at a time
+
+Name the first detail that makes a frame feel fake, then make exactly one change matched to that defect. Delete conflicting trigger words before adding new adjectives. Generate twice before rewriting: a defect that appears once is noise, a defect that appears twice is wording.
+
+- Plastic or waxy skin: remove beauty words, use one directional light, ask for restrained highlights and natural tonal variation.
+- Face younger or more generic than reference: remove model/beauty descriptors, restate exact age, bone structure, and asymmetry from the reference.
+- Melted hands: simplify the pose or change the crop, assign each hand one job; do not pile on negative words.
+- Doll eyes: ask for a single subtle window catchlight, remove glowing/sparkling eye words.
+- Two people look alike: restate A-left B-right assignments with distinct outfits and anchors.
+- Face pasted onto the room: fix shared light direction, color temperature, and sharpness before touching the face.
+
+Edit a local defect; regenerate only when scene logic or identity is broadly wrong. When identity is broadly wrong, return to the original reference or baseline, never edit the drifted output further.
+
 ## Check and deliver
 
 - Score every frame before delivery on a weighted 100-point rubric: identity and permanent markers 30, skin and optical realism 25, skin tone age and hair fidelity 20, gaze spatial anatomy and contact physics 15, scene and task execution 10. Regenerate any frame scoring below 24 of 30 on identity, below 12 of 15 on gaze/anatomy/contact, or below 85 total; do not average away a failing axis. Record the score per frame in the delivery package so sets can be compared across sessions.
