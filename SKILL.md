@@ -97,6 +97,12 @@ Selfie technique: phone slightly above eye level and tilted down, chins slightly
 
 See [the selfie pose library](references/selfie-poses.md) for emotion mapping.
 
+## Vitality mode: movement and aliveness
+
+When the user wants aliveness over polish, switch to vitality mode (see [vitality pose library](references/vitality-poses.md)): bodies in motion (leaning back holding raised hands, lifting and carrying, spinning, jumping), expressions released (head-back laughter, open smiles, closed-eye enjoyment), diagonal body lines, low angles for energy and top-down close-ups for intimacy, motion blur on hands feet and hems but never on faces. Wardrobe carries life: color-blocked outdoor jackets with knit hats, layered sweaters over plaid, earth-tone loose trousers, white tees with jeans, slip dresses, home clothes with white socks. One dominant color grade rules the frame: golden sunset, pink-blue sea of clouds, saturated lake blue-green, pink-purple studio gradient, cold blue interior, warm film grain.
+
+Vitality conflicts with identity precision: big laughter, thrown-back heads, and profile views all damage likeness. Manage the tradeoff explicitly: lock identity from the baseline first, keep faces three-quarter rather than full profile, laugh wide but do not throw the head fully back, keep motion blur off faces. The identity floor still applies; aliveness never trades away the face. Tell the user which mode a set is in before generating.
+
 ## Compose like a photographer
 
 - Build depth in every frame: a foreground element (a hand reaching toward the lens, blurred flowers, a doorway edge, falling snow), the couple in the middle ground, and a legible background that says where they are. Flat two-people-against-a-wall framing is the main amateur tell.
