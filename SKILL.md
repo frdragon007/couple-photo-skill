@@ -8,6 +8,16 @@
 
 - Confirm which photo belongs to which person. Prefer clear faces, similar age presentation, and photos without sunglasses or heavy filters.
 
+## Balance the two portraits first
+
+- Before generating any couple frame, compare how polished each source photo looks: lighting, skin clarity, sharpness, styling, makeup or grooming, and overall photo quality. Do not announce a ranking of the two people's looks to the user.
+
+- Retouch the person whose source photo is less polished first, using a natural celebrity-portrait standard: reshape flattering light and catchlights, remove oil shine, blemishes, and color unevenness while keeping pores and skin texture, correct white balance, tidy hair edges, and clean glasses reflections. Keep the person fully recognizable; never slim the face into someone else, change bone structure, or erase distinctive features.
+
+- Aim for both people to sit at the same visual polish level in the final frames, so neither looks pasted in from a lower-quality photo. If both source photos are already equally polished, apply only light matching retouch to both.
+
+- Use the retouched portrait as the identity reference for every frame in the set. Check in quality control that the retouch stayed consistent and did not drift across frames.
+
 ## Set the relationship mood
 
 - Choose one mood level for the set. Use early dating for distance and eye contact, honeymoon for hand-holding and close selfies, and long-term partners for relaxed home and everyday scenes.
