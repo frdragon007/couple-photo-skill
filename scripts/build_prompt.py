@@ -100,7 +100,15 @@ def main() -> int:
             print(f"{key}: {name}")
         return 0
 
-    print(build(args.scene, args.mood, args.camera, args.pose))
+    mode_text = {
+        "precision": "模式：精准，表情封顶轻轻微笑，身份优先。",
+        "vitality": "模式：生命力，身体在动大笑外放，对角线构图，动态模糊只在手脚衣角不糊脸，脸保持三分之四，身份门槛不变。",
+        "faceless": "模式：不露脸故事帧，背影或手部细节，视线留白。",
+        "carousel": "模式：轮播叙事，一套服装一个色调贯穿全组，本张是一个节拍。",
+        "daily": "模式：日常仪式镜子自拍，平凡日常拍成亲密感，镜面逻辑正确。",
+        "detail": "模式：细节帧，牵手戒指杯子等特写。",
+    }[args.mode]
+    print(build(args.scene, args.mood, args.camera, args.pose) + mode_text)
     return 0
 
 
