@@ -26,6 +26,10 @@ Decide before generating how precise likeness must be, and pick the method accor
 - Two-step identity for regenerated scenes: first generate a solo frontal portrait from the face crop and source, verify it matches, then use that verified portrait as the identity reference for couple frames. Describe facial features precisely in words too (face shape, forehead, brow, eye shape, nose, lip fullness) and name what it must not become.
 - Direct regeneration only when a new scene is required and some drift is acceptable. Say so to the user before generating, not after delivery.
 
+Crop both faces, not just hers: the man's face drifts too in wide frames. Pass a face crop for each person whose face is small in their source photo, and name his anchors explicitly (face width, brow, glasses shape, hairline, smile asymmetry).
+
+Fix one identity baseline image per set: the first verified frame (or the verified solo portraits) becomes the baseline, and every later frame references that same baseline image, not the original uploads again. This keeps the same two faces across all nine frames instead of nine slightly different couples. If a frame drifts from the baseline, regenerate that frame against the baseline.
+
 Identity outranks candid: big laughs, profile views, and heads thrown back destroy likeness. Cap expression intensity at a gentle smile and keep faces frontal or three-quarter to camera when identity matters; candid feeling comes from hands, posture, and shared focus, not extreme facial movement. Check both faces against references before delivery and regenerate drifted frames even if the mood is good.
 
 Equal eye level, no looming: avoid one standing over the other seated looking down while she looks up; it creates a height and power gap, tucked chin, dangling arm, and forced smile. Prefer both standing, both seated side by side, or walking together, faces near the same height. Give them a shared action mid-moment (walking and talking, looking at a phone together, clinking cups) instead of a posed gaze; candid action fixes stiff posture and fake expression at once, within the expression cap above.
