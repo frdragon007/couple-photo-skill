@@ -155,6 +155,14 @@ Harmony is not both people looking perfect. It is both people belonging to the s
 
 See [harmony and aesthetics notes](references/harmony-aesthetics.md) for the scoring rubric.
 
+## Set formats beyond nine singles
+
+- Photo-booth grid: one 3x3 master image, same subjects, room, wardrobe, framing, and lighting in all nine panels; only expressions, small head movements, and synchronized micro-poses change. Both perform the same or mirrored gesture per panel. List the nine panel poses in order so the user can request targeted regeneration of one panel. Square overall output, no text.
+- Cinematic contact sheet: nine panels in one environment across shot scales (wide establishing, full body, medium, close-up, detail), same people, clothes, and lighting; depth of field shifts realistically with scale. Use it to plan a set or a video before committing to singles.
+- Paired avatars: generate one wide image split down the middle, A on the left half facing right, B on the right half facing left, one continuous background, then crop into two square avatars. Lock a shared color palette in hex values and reuse the exact same style wording for both halves; palette unity is what makes two images read as a pair. Keep backgrounds simple and faces large, avatars display small. Verify head size and shoulder line align across the pair before delivery.
+
+Never invent panels to fill a grid; generate the number of frames the story actually has.
+
 ## Camera brief and format lock
 
 Replace vague quality words with concrete photographic decisions in every prompt: focal length (35mm street and lifestyle, 50mm natural perspective, 85mm portrait compression; never wide-angle close-ups, they distort noses and widen faces), aperture and depth of field, camera distance and height, one motivated key light with direction and quality, and one capture look (phone photo, 35mm film, editorial). Lock the aspect ratio before generating (3:4 portrait default, 9:16 vertical, 1:1 square) and verify the output ratio; ratio drift is a defect, not a variation.
