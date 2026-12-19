@@ -157,7 +157,7 @@ See [harmony and aesthetics notes](references/harmony-aesthetics.md) for the sco
 
 ## Check and deliver
 
-- Score every frame before delivery on identity, polish parity, age and style parity, light and color unity, contact physics, expression believability, lens logic, and setting believability. Regenerate any frame scoring below 4 of 5 on identity or contact, or below 3 of 5 on any other axis; do not average away a failing axis.
+- Score every frame before delivery on a weighted 100-point rubric: identity and permanent markers 30, skin and optical realism 25, skin tone age and hair fidelity 20, gaze spatial anatomy and contact physics 15, scene and task execution 10. Regenerate any frame scoring below 24 of 30 on identity, below 12 of 15 on gaze/anatomy/contact, or below 85 total; do not average away a failing axis. Record the score per frame in the delivery package so sets can be compared across sessions.
 
 - Check composition as well as anatomy: foreground depth, leading lines, negative space, shot-scale variety across the set, contact points, and whether each frame's emotion matches its scene. Regenerate flat, symmetrical, face-filled frames.
 
