@@ -111,6 +111,8 @@ Harmony is not both people looking perfect. It is both people belonging to the s
 
 - Keep micro-expression asymmetry. Real faces are slightly uneven: one eye narrows more, one mouth corner lifts first, heads tilt at different angles. Perfectly mirrored smiles and identical head tilts look generated. Let one person lead the emotion and the other react a beat behind.
 
+- Outfit harmony: dress the man to match the woman, not the other way round. Read her outfit first (style family, formality, color palette, season, era, fashion effort) and build his outfit to the same level: same style family (street, vintage, formal, ancient costume, sporty), same formality, colors that echo hers without copying the pattern, similar fabric quality and fit, and footwear of the same occasion. If she is in a styled dress and boots, he does not stay in a work jacket and everyday shoes; upgrade him to a fitted jacket, clean tee or shirt, tailored trousers, and matching boots or clean sneakers. Identical matching outfits are costume; coordinated outfits are couple. Check hair and grooming effort too: styled hair beside unstyled hair breaks the pair.
+
 - Dress for the same weather and occasion. Coat weight, sleeve length, footwear, and formality must agree with the scene and with each other. One accent color repeated between them is enough; matching outfits plus matching accessories plus matching poses is costume, not couple.
 
 - Keep the setting lived-in. A believable room has one or two imperfect details and ordinary objects; a believable street has uneven light and partial strangers kept out of focus or out of frame. Backgrounds that are cleaner than the people steal reality from the couple.
