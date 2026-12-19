@@ -194,6 +194,18 @@ When frames will be printed or framed, generate or upscale to the print size bef
 
 Never invent panels to fill a grid; generate the number of frames the story actually has.
 
+## Social-native formats from high-engagement posts
+
+High-like couple posts on Douyin, Xiaohongshu, Weibo, and Instagram share formats beyond the classic nine singles:
+
+- Faceless story frames: back views walking hand in hand, heads leaning together from behind, hands and rings in close-up, one partner photographing the other. Story without faces; also the safest format when likeness or privacy is a concern, and a strong set opener or closer.
+- Carousel narrative: a set told as slides with one outfit story and one color story across all frames, each slide a different beat (mirror selfie, detail, wide, close). Matching or echoing outfits across the carousel read as one story, not nine separate shoots.
+- Everyday mirror selfies: brushing teeth in pajamas, getting ready together, elevator mirror. Mundane rituals photograph as intimacy; keep the phone and mirror logic honest.
+- Phone-in-phone recursion: one holds a phone showing the other's photo, or both photograph each other across a street. A native social-media visual joke that also solves one partner being behind the camera.
+- Detail and prop frames: intertwined hands with a ring, two cups, shared earphones forming a heart, ticket stubs. One detail frame per set minimum; high-engagement carousels always include one.
+- Gaze-space composition: leave a third of the frame empty in the direction they look; staggered depth (one a half-step ahead, turning back) instead of standing in a line; shoulders within 30 to 50 centimeters or the pair reads as strangers.
+- Film-grid and timestamp treatment: vintage film borders and date stamps as a deliberate style layer for night and travel sets, applied consistently, never as fake metadata.
+
 ## Camera brief and format lock
 
 Replace vague quality words with concrete photographic decisions in every prompt: focal length (35mm street and lifestyle, 50mm natural perspective, 85mm portrait compression; never wide-angle close-ups, they distort noses and widen faces), aperture and depth of field, camera distance and height, one motivated key light with direction and quality, and one capture look (phone photo, 35mm film, editorial). Lock the aspect ratio before generating (3:4 portrait default, 9:16 vertical, 1:1 square) and verify the output ratio; ratio drift is a defect, not a variation.
