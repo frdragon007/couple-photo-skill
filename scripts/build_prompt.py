@@ -65,7 +65,7 @@ def build(scene: str, mood: str, camera: str, pose: str | None = None) -> str:
     pose_text = f"自拍姿势：{SELFIE_POSES[pose]}。手机略高于眼睛微微下倾，举手机的手臂入镜形成前景，两张脸离镜头距离接近。" if pose else ""
     return (
         f"把图一和图二的两个人合成一张情侣日常照，场景是{name}，{background}。"
-        f"{MOODS[mood]}。{CAMERAS[camera]}。{pose_text}"本张情感：{EMOTIONS[scene]}，眼神、嘴角、眉毛和头部倾斜都为这个情感服务。"
+        f"{MOODS[mood]}。{CAMERAS[camera]}。{pose_text}本张情感：{EMOTIONS[scene]}，眼神、嘴角、眉毛和头部倾斜都为这个情感服务。"
         "严格保留两个人的脸型、五官、发型和个人特征，必须一眼认出是同两个人。"
         "身高差、头身比例、眼线和透视一致，站在同一地面，接触阴影自然。"
         "生成前先比较两张源照片的精致程度，对光线、皮肤状态、清晰度和造型相对不精致的一方做自然级美颜精修：重塑光线和眼神光，去油光瑕疵但保留毛孔纹理，校正肤色，整理发丝和眼镜反光；不换脸、不改骨相，保留个人特征，使两人精致程度一致。"
