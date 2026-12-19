@@ -56,6 +56,16 @@ Equal eye level, no looming: avoid one standing over the other seated looking do
 
 - Coordinate outfits by color family and formality. Use echoing colors and fabrics instead of identical costumes.
 
+## Assign identity before style
+
+Treat a couple frame as two identity assignments, not one group description. In every prompt, in this order: exactly two distinct adults; person A position (left/right, foreground/background) and wardrobe; person B position and wardrobe; one shared action; who holds the only prop; camera and light. Identity, position, and ownership come before aesthetic terms. Never merge or average their features, and keep the A/B order and left/right assignment identical across the whole set so faces do not swap.
+
+Label every reference with one role: image 1 is person A's face, image 2 is person B's face, image 3 is the identity baseline. Unlabeled references get averaged into a stranger. Keep the identity description word-for-word identical across frames; changing synonyms between frames reads as a different person. Change one variable at a time between retries: scene, action, or light, never identity text and files.
+
+Hand ownership: assign each hand explicitly (A's left hand holds B's right hand; B's other hand holds the cup; A's other hand rests on the table). Tangled forearms and three-arm clipping come from unassigned hands. Keep both faces unobstructed; if faces merge or a person drops out, simplify the pose before adding style.
+
+Keep distinct skin tones: do not bleach or equalize the two people's native undertones into one porcelain tone. Sanitize beauty buzzwords out of prompts (flawless, porcelain, doll-like, perfect, 8k, masterpiece); they trigger generic influencer faces and plastic skin. Replace them with concrete photographic decisions: focal length, aperture, light direction, film or phone look.
+
 ## Build the set
 
 - Deliver a coherent set by default. Plan nine frames as one day together, moving from meeting to date activity, meal, walk, and a closing frame.
