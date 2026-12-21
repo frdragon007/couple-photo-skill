@@ -1,5 +1,20 @@
 # 《恋人镜头》Couple Photo Skill
 
+## 适合场景
+真情侣夫妻补拍、本人+虚构AI伴侣、双方同意的成年人。不适用于未成年人和未经同意普通人。
+
+## 怎么安装
+```bash
+git clone https://github.com/frdragon007/couple-photo-skill.git
+```
+
+## 示例输出
+9张成组情侣写真+提示词+100分评分卡；模式 precision/vitality/faceless/carousel/daily/detail。
+
+[示例图位置：9宫格组图，待补真实图]
+
+---
+
 输入两个人的照片，生成一组像真情侣日常拍的 AI 情侣写真。
 
 它和“一键合照”的区别在四件事：**关系氛围、场景叙事、镜头语言、组图一致性**。一次交付 9 张成组照片，像一天的恋爱记录，而不是 9 张互不相干的拼图。
